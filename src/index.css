@@ -66,3 +66,5 @@ button:focus-visible {
     background-color: #f9f9f9;
   }
 }
+/* 👈 기존의 모든 CSS 내용을 지우고 이 한 줄만 남겨주세요. */
+@import 'tailwindcss';
