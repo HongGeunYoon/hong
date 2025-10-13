@@ -2,7 +2,7 @@ function App() {
   return (  
     <div className="flex min-h-screen items-center justify-center bg-gray-100"> 
       <h1 className="text-4xl font-bold text-blue-500">
-        Hello Tailwind + Vite + React + TS
+        테스트용
       </h1>    
     </div>
   );
